@@ -108,3 +108,7 @@ The app attempts to download these if not present. In restricted environments, d
 
 ## Acknowledgements
 - Real-ESRGAN by Xintao et al. https://github.com/xinntao/Real-ESRGAN
+
+## Support
+
+If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
